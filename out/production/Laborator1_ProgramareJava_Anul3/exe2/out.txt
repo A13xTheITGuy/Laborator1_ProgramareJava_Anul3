@@ -1,0 +1,5 @@
+
+ | OUTPUT | Sum: 27
+ | OUTPUT | Avg: 4.5
+ | OUTPUT | Min: 2
+ | OUTPUT | Max: 8
